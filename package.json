@@ -1,0 +1,24 @@
+{
+  "name": "playwrightautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test tests/NetworkTest.spec.js --headed",
+    "SafariScripts": "npx playwright test tests/ClientAppOtherwayPO.spec.js --config playwright.config1.js --project=safari",
+    "CucumberRegression": "npx cucumber-js --tags '@Validation' --retry 1 --exit --format html:cucumber-report.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.0.9",
+    "allure-playwright": "^3.7.2"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^12.8.2",
+    "exceljs": "^4.4.0"
+  }
+}
